@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Neha &amp; Dharmesh, wedding invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@400;500;600&family=Noto+Serif+Gujarati:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Montserrat:wght@400;500&family=Noto+Serif+Gujarati:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{--ivory:#FCF6EE;--blush:#F6DDDD;--wine:#6e1f2f;--gold:#C9A25A;--gold2:#E3C98F;--ink:#3a2229;--mute:#7d6468;color-scheme:light}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -109,6 +109,60 @@ footer h2{font-size:26px}
 .cd2.st{padding:10px 10px 14px;background:#fff;height:400px;width:240px;margin-left:-120px}
 .cd2.st img{width:100%;height:330px;object-fit:cover;object-position:50% 25%;border-radius:12px;display:block;margin-bottom:8px}
 .cd2.st .pf{font-style:italic;color:var(--wine);font-size:16px}
+
+/* premium pass */
+:root{--wine:#5c1a28;--gold:#B8964F;--gold2:#DCC58A;--mute:#6f5a5e;--line:#e6d8bf;--sage:#7d8a6c}
+body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.85%22 numOctaves=%222%22/%3E%3CfeColorMatrix values=%220 0 0 0 0.45 0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 .5 0%22/%3E%3C/filter%3E%3Crect width=%22200%22 height=%22200%22 filter=%22url(%23n)%22/%3E%3C/svg%3E");opacity:.2;mix-blend-mode:multiply}
+html,body{background:linear-gradient(#FDF8F0,#F9EBE6 55%,#FDF8F0);font-weight:400;font-size:15px;letter-spacing:.01em}
+h1,h2,h3,.pf,.cd,.inv{font-family:"Cormorant Garamond",Georgia,serif}
+h2{font-size:38px;font-weight:500;letter-spacing:.01em;line-height:1.15}
+section{overflow-x:clip}
+h2::after{content:"";display:block;width:140px;height:14px;margin:16px auto 0;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 140 14%22%3E%3Cg fill=%22none%22 stroke=%22%23B8964F%22 stroke-width=%22.9%22%3E%3Cpath d=%22M2 7h54M84 7h54%22/%3E%3Cpath d=%22M70 1.5l5.5 5.5-5.5 5.5L64.5 7z%22/%3E%3Cpath d=%22M60 7h2.5M77.5 7H80%22/%3E%3C/g%3E%3Ccircle cx=%2258%22 cy=%227%22 r=%221.1%22 fill=%22%23B8964F%22/%3E%3Ccircle cx=%2282%22 cy=%227%22 r=%221.1%22 fill=%22%23B8964F%22/%3E%3C/svg%3E") center/contain no-repeat}
+footer h2::after,#sc h3::after{display:none}
+section{padding:96px 26px}
+.tag{letter-spacing:.36em;font-size:10px;color:#8a6d33;font-weight:500;margin:0 0 12px}
+.lead,.hint,.sm{color:var(--mute)}
+#mg{display:none}
+#petals{display:none}
+.p1{padding-top:90px}
+.arch{inset:56px 20px 30px;border:1px solid var(--gold);box-shadow:0 0 0 7px #FDF8F0,0 0 0 8px rgba(184,150,79,.55)}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(#FDF8F0 0,rgba(253,248,240,.35) 38%,rgba(253,248,240,.35) 62%,#FDF8F0 100%)}
+.arch img{opacity:.6}
+.med{border:1px solid var(--gold);box-shadow:0 0 0 4px #FDF8F0,0 0 0 5px rgba(184,150,79,.5);color:var(--wine);background:#FDF8F0}
+.p1 .sm{letter-spacing:.3em;font-size:10px;color:#8a6d33}
+.nm{font-family:"Pinyon Script",cursive;font-weight:400;font-size:clamp(60px,18vw,78px);line-height:1.15;min-height:80px;margin:0;color:var(--wine)}
+.pf.am{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:30px;background:linear-gradient(120deg,#9c7a34,#e6cf93 50%,#a8863c);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.inv{font-size:19px;color:var(--ink);font-style:italic;max-width:250px}
+.p1 .pf{font-size:20px;color:var(--wine)}
+.ar{border-color:var(--gold)}
+.btn{border:1px solid var(--gold);background:var(--wine);color:#f8ecd2;letter-spacing:.24em;font-size:10.5px;font-weight:500;padding:15px 30px;border-radius:2px;position:relative}
+.btn::after{content:"";position:absolute;inset:3px;border:1px solid rgba(220,197,138,.55);pointer-events:none}
+.btn.l{background:transparent;color:var(--wine)}.btn.l::after{border-color:rgba(184,150,79,.35)}
+.cd{display:flex;justify-content:center;margin:26px 0 22px;white-space:normal}
+.cd .u{display:grid;gap:2px;padding:0 16px;border-left:1px solid var(--line)}.cd .u:first-child{border:0}
+.cd b{font-weight:500;font-size:38px;line-height:1;color:var(--wine);font-variant-numeric:tabular-nums}
+.cd small{font-size:9px;letter-spacing:.28em;color:#8a6d33}
+.rod{height:12px;background:linear-gradient(#f2dca2,#b58e45 55%,#80612a)}
+#sc{background:linear-gradient(#fffaf2,#fbf1e3);border-color:var(--gold)}
+#sc .d{font-size:96px;font-weight:500}
+.cd2{width:256px;border-radius:18px;border:1px solid rgba(184,150,79,.7);background:linear-gradient(180deg,color-mix(in srgb,var(--t,#ddd) 17%,#fffaf2),#fffaf2 58%);box-shadow:0 18px 36px rgba(60,30,20,.16)}
+.cd2:not(.st)::before{content:"";position:absolute;inset:7px;border:1px solid rgba(184,150,79,.5);border-radius:12px;pointer-events:none}
+.cd2 .ic{border:1px solid var(--gold);box-shadow:0 0 0 4px rgba(255,250,243,.9)}
+.cd2 h3{font-size:32px}
+.cd2 .w{letter-spacing:.22em;font-size:10px;color:#8a6d33;font-weight:500}
+.cd2 p{font-size:13.5px;color:var(--ink)}
+.dc{background:transparent;border:1px solid rgba(184,150,79,.55);border-radius:2px;font-weight:500;letter-spacing:.02em}
+.dc i{border-radius:50%;width:14px;height:14px}
+.cd2.st{background:#fffdf8;border:1px solid rgba(184,150,79,.7)}
+.cd2.st .pf{font-size:19px}
+.cd2.st img{border-radius:3px}
+.pol{padding:9px 9px 12px;box-shadow:0 14px 28px rgba(60,30,20,.2);font-size:18px;background:#fffdf8;border:1px solid #efe3cc}
+.circ{border:1px solid var(--gold);box-shadow:0 0 0 5px #FDF8F0,0 0 0 6px rgba(184,150,79,.55)}
+.mp{border-radius:4px;background:#efe7d6;border:1px solid var(--gold);box-shadow:0 14px 28px rgba(60,30,20,.14)}
+.ad{font-size:14px}
+.script{font-family:"Pinyon Script",cursive;font-size:52px;color:var(--wine);margin:0 0 6px;line-height:1.2}
+footer h2{font-size:26px;font-style:italic;font-weight:400}
+footer{padding-top:60px}
 </style>
 </head>
 <body class="lock">
@@ -166,7 +220,7 @@ footer h2{font-size:26px}
 <p class="tag bl">LOCATION</p>
 <h2 class="bl">How to reach</h2>
 <a class="mp bl" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sri+Ahobila+Math+Hall+Rd+no+8+Chembur+East+Mumbai+400071" aria-label="Open the wedding venue in Google Maps">
-<svg viewBox="0 0 300 170"><rect width="300" height="170" rx="12" fill="#f6ead9"/><rect x="20" y="20" width="80" height="50" rx="6" fill="#efd9c4"/><rect x="120" y="14" width="60" height="30" rx="6" fill="#dfe9dc"/><rect x="190" y="90" width="90" height="56" rx="6" fill="#efd9c4"/><ellipse cx="70" cy="125" rx="46" ry="24" fill="#cfe1e4"/>
+<svg viewBox="0 0 300 170"><rect width="300" height="170" rx="12" fill="#efe7d6"/><rect x="20" y="20" width="80" height="50" rx="6" fill="#e6dcc6"/><rect x="120" y="14" width="60" height="30" rx="6" fill="#cfd9c3"/><rect x="190" y="90" width="90" height="56" rx="6" fill="#e6dcc6"/><ellipse cx="70" cy="125" rx="46" ry="24" fill="#d3e0de"/>
 <path class="rt" d="M30 150 C90 90 140 140 190 85 S250 60 238 52" fill="none" stroke="#6e1f2f" stroke-width="3"/>
 <g class="pin"><path d="M238 20c-11 0-19 8-19 19 0 14 19 33 19 33s19-19 19-33c0-11-8-19-19-19z" fill="#6e1f2f"/><circle cx="238" cy="39" r="7" fill="#F6DDDD"/></g></svg>
 <p class="sm" style="margin:6px 0 2px">TAP TO OPEN IN MAPS</p></a>
@@ -178,6 +232,7 @@ footer h2{font-size:26px}
 
 <footer>
 <img class="circ bl" data-im="1" alt="Neha and Dharmesh dancing">
+<p class="script bl">Neha &amp; Dharmesh</p>
 <h2 class="bl">We can’t wait to celebrate with you</h2>
 <p class="pf bl" style="font-style:italic;margin:14px 0 4px">With love, Dineshbhai Palabhai Wagh and family</p>
 <p class="sm bl"><a href="tel:+919653158912" style="color:var(--wine)">96531 58912</a></p>
@@ -197,13 +252,13 @@ items.forEach((it,i)=>{car.insertAdjacentHTML("beforeend",html(it,i));dots.inser
 function pos(){[...car.children].forEach((c,i)=>{const d=((i-ix+n+h)%n)-h,v=Math.abs(d)<=1;c.style.transform=`translate3d(${d*58}%,0,${d?-120:0}px) rotateY(${d*-32}deg) scale(${d?.86:1})`;c.style.opacity=v?(d?.7:1):0;c.style.zIndex=3-Math.abs(d);c.style.pointerEvents=v?"auto":"none"});[...dots.children].forEach((b,i)=>b.className=i==ix?"a":"")}
 pos();car.onpointerdown=e=>sx=e.clientX;
 car.onpointerup=e=>{if(sx===null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>35){ix=(ix+(dx<0?1:-1)+n)%n;pos()}}}
-mk($("#car"),$("#dots"),FN,f=>`<div class="cd2" style="background:${f.bg}"><div class="ic gu">${f.ic}</div><h3>${f.n}</h3><div class="w">${f.w}</div>${f.p.map(t=>`<p>${t}</p>`).join("")}<div class="dc"><i style="background:${f.c}"></i>${f.dc}</div></div>`);
+mk($("#car"),$("#dots"),FN,f=>`<div class="cd2" style="--t:${f.c}"><div class="ic gu">${f.ic}</div><h3>${f.n}</h3><div class="w">${f.w}</div>${f.p.map(t=>`<p>${t}</p>`).join("")}<div class="dc"><i style="background:${f.c}"></i>${f.dc}</div></div>`);
 mk($("#car2"),$("#dots2"),[[0,"Mid-dance"],[1,"Dancing in the street"],[2,"Blessings at the temple"],[3,"A walk together"],[4,"Hands full of mehendi"]],x=>`<div class="cd2 st"><img src="${IM[x[0]]}" alt="${x[1]}"><div class="pf">${x[1]}</div></div>`);
 /* marigold strings */
 const mg=$("#mg");for(let k=0;k<7;k++){const b=document.createElement("b");for(let j=0;j<5+(k%3)*2;j++)b.appendChild(document.createElement("i"));mg.appendChild(b)}
 /* petals */
-function petals(n,burst){for(let i=0;i<n;i++){const e=document.createElement("i"),c=["#E8A5B0","#F2C230","#C25AA8","#B5282F","#fff"];
-Object.assign(e.style,{position:"fixed",zIndex:30,pointerEvents:"none",left:(burst?50:Math.random()*100)+"%",top:(burst?45:-20)+"px",width:"11px",height:"16px",borderRadius:"70% 0 70% 0",background:c[i%5]});
+function petals(n,burst){for(let i=0;i<n;i++){const e=document.createElement("i"),c=["#EBC4C4","#D9BE82","#F3DDDD","#C9A25A","#fff"];
+Object.assign(e.style,{position:"fixed",zIndex:30,pointerEvents:"none",left:(burst?50:Math.random()*100)+"%",top:(burst?45:-20)+"px",width:"9px",height:"13px",borderRadius:"70% 0 70% 0",background:c[i%5]});
 if(burst)e.style.top="45%";document.body.appendChild(e);
 const dx=(Math.random()-.5)*(burst?420:160),dy=burst?(Math.random()*-200):innerHeight+40;
 const a=e.animate([{transform:"translate(0,0) rotate(0)",opacity:1},burst?{transform:`translate(${dx*.6}px,${dy}px) rotate(200deg)`,opacity:1,offset:.35}:{transform:`translate(${dx/2}px,${dy/2}px) rotate(300deg)`,opacity:.9,offset:.5},{transform:`translate(${dx}px,${innerHeight+40}px) rotate(640deg)`,opacity:.6}],{duration:(burst?2200:5000)+Math.random()*3500,delay:Math.random()*(burst?200:2500),easing:"ease-in"});a.onfinish=()=>e.remove()}}
@@ -214,7 +269,7 @@ const book=$("#book");let opened=false;
 book.onclick=()=>{if(opened)return;opened=true;const bk=$("#bk");bk.classList.add("o");setTimeout(()=>{bk.classList.add("go");document.body.classList.remove("lock");petals(16);type($("#n1"),"Neha",.3);type($("#n2"),"Dharmesh",.9);setTimeout(()=>bk.remove(),800)},2300)};
 /* reveal tassel */
 const sc=$("#sc"),tz=$("#tz");let P=0,done=false,sy=null;
-function setP(p){P=Math.max(0,Math.min(1,p));sc.style.height=P*270+"px";if(P>.02)$("#fg").style.display="none";if(P>=1&&!done){done=true;$("#hint").textContent="See you on Friday, 11 December 2026";petals(40,true)}}
+function setP(p){P=Math.max(0,Math.min(1,p));sc.style.height=P*270+"px";if(P>.02)$("#fg").style.display="none";if(P>=1&&!done){done=true;$("#hint").textContent="See you on Friday, 11 December 2026";petals(34,true)}}
 function anim(to){const f=P,t0=performance.now();(function s(t){const k=Math.min(1,(t-t0)/700);setP(f+(to-f)*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(s)})(t0)}
 tz.onpointerdown=e=>{sy=e.clientY;tz.setPointerCapture(e.pointerId)};
 tz.onpointermove=e=>{if(sy!==null&&!done)setP((e.clientY-sy)/220)};
@@ -222,7 +277,7 @@ tz.onpointerup=()=>{if(sy===null)return;const moved=P>0.03;sy=null;if(!done)anim
 tz.onkeydown=e=>{if(e.key=="Enter"||e.key==" ")anim(1)};
 /* countdown */
 const T=new Date("2026-12-11T11:00:00+05:30"),cdEl=$("#cd"),z=n=>String(n).padStart(2,"0");
-setInterval(()=>{let s=Math.max(0,Math.floor((T-Date.now())/1000));cdEl.innerHTML=`${z(Math.floor(s/86400))} <small>DAYS</small> &middot; ${z(Math.floor(s%86400/3600))} <small>HRS</small> &middot; ${z(Math.floor(s%3600/60))} <small>MIN</small> &middot; ${z(s%60)} <small>SEC</small>`},1000);
+setInterval(()=>{let s=Math.max(0,Math.floor((T-Date.now())/1000));cdEl.innerHTML=[[Math.floor(s/86400),"DAYS"],[Math.floor(s%86400/3600),"HRS"],[Math.floor(s%3600/60),"MIN"],[s%60,"SEC"]].map(a=>`<span class="u"><b>${z(a[0])}</b><small>${a[1]}</small></span>`).join("")},1000);
 /* copy */
 $("#cp").onclick=function(){const t="Sri Ahobila Math Hall, Ground Floor, Rd no 8, near Diamond Garden, Chembur East, Mumbai 400071",b=this;
 const ok=()=>{b.textContent="COPIED";setTimeout(()=>b.textContent="COPY ADDRESS",1800)};
